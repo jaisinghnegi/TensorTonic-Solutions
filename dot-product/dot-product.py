@@ -6,5 +6,7 @@ def dot_product(x: list, y: list) -> float:
     """
     # Write code here
     sum = 0
-    return float(np.dot(x,y))
+    for i in range(len(x)):
+        sum += x[i] * y[i]
+    return sum
     pass
